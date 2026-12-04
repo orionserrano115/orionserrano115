@@ -19,20 +19,20 @@ CRUD developed with PHP, MySQL, HTML, CSS, and JavaScript.
 
 🔗 https://https://github.com/orionserrano115/GestionArticulos
 
-🌐 https://https://trainee115.alwaysdata.net/
+🌐 https://trainee115.alwaysdata.net/
 
 ### 🔌 API Consumption with PHP
 Integration and processing of JSON data from external APIs.
 
-🔗 https://https://github.com/orionserrano115/funcionamineto__APIs
+🔗 https://github.com/orionserrano115/funcionamineto__APIs
 
 ### 📚 Student Registration
 
 REST API with Flask and MySQL for student management. Includes full CRUD, validations, error handling, and production deployment with AlwaysData.
 
-🔗 GitHub: https://https://github.com/orionserrano115/registroEstudiantes
+🔗 GitHub: https://github.com/orionserrano115/registroEstudiantes
 
-🌐 Demo: https://https://trainee115.alwaysdata.net/cliente3
+🌐 Demo: https://trainee115.alwaysdata.net/cliente3
 
 ## Education
 🎓 Labor Technician in Computer Systems Assistant - Comfandi (2025 - 2026)
