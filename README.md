@@ -17,22 +17,22 @@ Full Stack Developer, I work with Python, JavaScript, PHP(APIs), and MySQL to cr
 ### 📦 Inventory Management
 CRUD developed with PHP, MySQL, HTML, CSS, and JavaScript.
 
-🔗 https://github.com
+🔗 https://https://github.com/orionserrano115/GestionArticulos
 
-🌐 https://alwaysdata.net
+🌐 https://https://trainee115.alwaysdata.net/
 
 ### 🔌 API Consumption with PHP
 Integration and processing of JSON data from external APIs.
 
-🔗 https://github.com
+🔗 https://https://github.com/orionserrano115/funcionamineto__APIs
 
 ### 📚 Student Registration
 
 REST API with Flask and MySQL for student management. Includes full CRUD, validations, error handling, and production deployment with AlwaysData.
 
-🔗 GitHub: https://github.com
+🔗 GitHub: https://https://github.com/orionserrano115/registroEstudiantes
 
-🌐 Demo: https://alwaysdata.netcliente3/estudiantes
+🌐 Demo: https://https://trainee115.alwaysdata.net/cliente3
 
 ## Education
 🎓 Labor Technician in Computer Systems Assistant - Comfandi (2025 - 2026)
